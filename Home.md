@@ -63,8 +63,6 @@ We will use Python, Jupyter notebook, CNN in Keras libraries and IBM Cloud Objec
 
 # Blog
 
-* http://developer.ibm.com/code/?p=37788&preview=1&_ppp=99a074a66f
-
 Image processing has very wide applications and is applicable to almost all domains. With the availability of cognitive services, it can be augmented to build solutions that are of far reaching consequences. Some of the areas where it is applicable are Medicine, video analysis, pattern recognition, robot vision, remote sensing among a host of other areas. And since image processing is a compute intensive process, algorithms and methodology used can be critical.
 
 One of the use cases of image processing can be in processing application forms where various documents like Driving license, passport, cheque leaf etc.. are submitted along with application forms which are scanned and stored. These images need to be classified as per their classes for taking actions further. The application forms so identified will need to be read and information identified. The use case can further be extended, e.g. answering natural language questions from application form documents, identifying objects, making robots understand what they see etc..
