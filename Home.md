@@ -12,8 +12,6 @@ Artificial Intelligence
 
 # Introduction
 
-If you are interested in clickstream analysis with compelling interactive visualization, this code pattern is for you. This code pattern uses Scala in a Jupyter Notebook to ingest and analyze clickstream data. The data is fed into IBM Db2 Event Store which is optimized for event-driven data processing and analytics. Brunel is used to create interactive charts to visualize customer behavior.
-
 If you are interested in high performing image classification methodology, this code pattern is for you. This code pattern uses Python Keras libraries in Jupyter notebook. Machine learning model is created, using data fed into Object Storage, which the classifies images as per training.
 
 # Author
