@@ -16,7 +16,7 @@ If you are interested in high performing image classification methodology, this 
 
 # Author
 
-By [Vishal Chahal](https://www.linkedin.com/in/vishalchahal), [Manjula Hosurmath](https://developer.ibm.com/code/author/mhosurma/), [Muralidhar Chavan](https://www.linkedin.com/in/muralidhar-chavan-3335b638/), [Neha Sethia](http://www.linkedin.com/in/nehasetia)
+By [Vishal Chahal](https://www.linkedin.com/in/vishalchahal/), [Smruthi Rajmohan](https://www.linkedin.com/in/smruthi-rajmohan-143088145/), [Muralidhar Chavan](https://www.linkedin.com/in/muralidhar-chavan-3335b638/), [Neha Sethia](http://www.linkedin.com/in/nehasetia/)
 
 # Code
 
